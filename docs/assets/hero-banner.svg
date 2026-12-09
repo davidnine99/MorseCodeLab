@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="MORSE://OPS Pro — Interactive Morse Code Learning Lab &amp; 3D Radio Arcade by DavidNine99">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050806" />
+      <stop offset="50%" stop-color="#09110c" />
+      <stop offset="100%" stop-color="#04080a" />
+    </linearGradient>
+
+    <radialGradient id="glow-green" cx="30%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#00ff66" stop-opacity="0.17" />
+      <stop offset="55%" stop-color="#00ff66" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#00ff66" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-cyan" cx="78%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#00ffff" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#00ffff" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#00ffff" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="title-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ecfff2" />
+      <stop offset="38%" stop-color="#00ff66" />
+      <stop offset="78%" stop-color="#00f5b8" />
+      <stop offset="100%" stop-color="#00ffff" />
+    </linearGradient>
+
+    <linearGradient id="wave-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ff66" stop-opacity="0.06" />
+      <stop offset="18%" stop-color="#00ff66" stop-opacity="0.95" />
+      <stop offset="52%" stop-color="#00ffff" stop-opacity="1" />
+      <stop offset="84%" stop-color="#00ff66" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#00ff66" stop-opacity="0.06" />
+    </linearGradient>
+
+    <linearGradient id="frame-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00ff66" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#00ffff" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#00ff66" stop-opacity="0.55" />
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00ff66" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.24" />
+    </pattern>
+
+    <filter id="neon-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="neon-tight" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="outer-clip">
+      <rect x="8" y="8" width="1264" height="424" rx="18" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Chassis -->
+  <rect x="0" y="0" width="1280" height="440" rx="22" fill="#030504" />
+  <g clip-path="url(#outer-clip)">
+    <rect x="8" y="8" width="1264" height="424" fill="url(#bg-grad)" />
+    <rect x="8" y="8" width="1264" height="424" fill="url(#grid)" />
+    <rect x="8" y="8" width="1264" height="424" fill="url(#glow-green)" />
+    <rect x="8" y="8" width="1264" height="424" fill="url(#glow-cyan)" />
+
+    <!-- Right-side Radio Oscilloscope Panel -->
+    <rect x="838" y="88" width="398" height="256" rx="12" fill="#060c09" fill-opacity="0.88" stroke="#00ff66" stroke-opacity="0.28" stroke-width="1.2" />
+    <g stroke="#00ff66" stroke-opacity="0.09" stroke-width="1">
+      <line x1="838" y1="152" x2="1236" y2="152" />
+      <line x1="838" y1="216" x2="1236" y2="216" stroke-dasharray="4 4" stroke-opacity="0.22" />
+      <line x1="838" y1="280" x2="1236" y2="280" />
+      <line x1="937" y1="88" x2="937" y2="344" />
+      <line x1="1037" y1="88" x2="1037" y2="344" />
+      <line x1="1136" y1="88" x2="1136" y2="344" />
+    </g>
+
+    <text x="856" y="114" fill="#66b380" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6">ON AIR // SHORTWAVE SIGNAL</text>
+    <circle cx="1212" cy="110" r="4" fill="#00ff66" filter="url(#neon-tight)" />
+    <text x="1164" y="114" fill="#00ff66" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="1">LIVE</text>
+
+    <!-- Carrier wave -->
+    <path
+      d="M 854 216
+         L 874 216
+         Q 880 176 886 216 Q 892 256 898 216
+         L 908 216
+         Q 914 176 920 216 Q 926 256 932 216
+         L 942 216
+         Q 948 176 954 216 Q 960 256 966 216
+         L 986 216
+         Q 993 158 1000 216 Q 1007 274 1014 216 Q 1021 158 1028 216 Q 1035 274 1042 216
+         L 1054 216
+         Q 1061 158 1068 216 Q 1075 274 1082 216 Q 1089 158 1096 216 Q 1103 274 1110 216
+         L 1126 216
+         Q 1132 176 1138 216 Q 1144 256 1150 216
+         L 1160 216
+         Q 1166 176 1172 216 Q 1178 256 1184 216
+         L 1194 216
+         Q 1200 176 1206 216 Q 1212 256 1218 216
+         L 1224 216"
+      fill="none"
+      stroke="url(#wave-grad)"
+      stroke-width="2.6"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      filter="url(#neon-soft)"
+    />
+
+    <line x1="854" y1="296" x2="1220" y2="296" stroke="#00ff66" stroke-opacity="0.16" stroke-width="1" />
+    <text x="856" y="317" fill="#66b380" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.8">3 RADIO TONES: CW · MILITARY · RELAY</text>
+    <text x="856" y="334" fill="#00ffff" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.8">SHORTWAVE STATIC · WAV EXPORT</text>
+    <text x="1158" y="334" fill="#00ff66" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="1">PLAY NOW</text>
+
+    <rect x="8" y="8" width="1264" height="424" fill="url(#scanlines)" />
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="8" y="8" width="1264" height="424" rx="18" fill="none" stroke="url(#frame-stroke)" stroke-width="1.5" />
+
+  <!-- Corner tactical brackets -->
+  <g stroke="#00ff66" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M 22 40 L 22 22 L 40 22" />
+    <path d="M 1240 22 L 1258 22 L 1258 40" />
+    <path d="M 22 400 L 22 418 L 40 418" />
+    <path d="M 1240 418 L 1258 418 L 1258 400" />
+  </g>
+
+  <!-- Top Telemetry Bar -->
+  <g>
+    <line x1="36" y1="62" x2="1244" y2="62" stroke="#00ff66" stroke-opacity="0.2" stroke-width="1" />
+    <circle cx="48" cy="39" r="5" fill="#00ff66" filter="url(#neon-tight)" />
+    <text x="64" y="43" fill="#c8ffd9" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="13" font-weight="600" letter-spacing="1.4">STATION ONLINE // 7.032 MHz</text>
+
+    <rect x="314" y="27" width="1" height="22" fill="#00ff66" fill-opacity="0.28" />
+    <text x="332" y="43" fill="#66b380" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="1.2">FREE · NO ADS · DESKTOP &amp; MOBILE · ZH / EN</text>
+
+    <rect x="960" y="25" width="278" height="27" rx="6" fill="#00ff66" fill-opacity="0.1" stroke="#00ff66" stroke-opacity="0.4" stroke-width="1" />
+    <text x="1099" y="43" text-anchor="middle" fill="#00ff66" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.2">BY DAVIDNINE99  ·  MORSECODE.HELP</text>
+  </g>
+
+  <!-- Left Main Hero Identity -->
+  <g>
+    <rect x="44" y="96" width="66" height="66" rx="14" fill="#06140c" stroke="#00ff66" stroke-opacity="0.7" stroke-width="1.8" filter="url(#neon-tight)" />
+    <path d="M 60 116 L 74 126 L 60 136" fill="none" stroke="#00ff66" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="78" y="131" width="17" height="5" rx="2.5" fill="#00ffff" />
+    <circle cx="62" cy="148" r="3.4" fill="#00ff66" />
+    <rect x="70" y="144.6" width="16" height="6.8" rx="3.4" fill="#00ffff" />
+    <circle cx="93" cy="148" r="3.4" fill="#00ff66" />
+
+    <text x="128" y="148" fill="url(#title-grad)" font-family="'Orbitron','SF Pro Display','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="56" font-weight="800" letter-spacing="3" filter="url(#neon-soft)">MORSE://OPS</text>
+
+    <rect x="538" y="106" width="82" height="36" rx="8" fill="#00ffff" fill-opacity="0.14" stroke="#00ffff" stroke-opacity="0.75" stroke-width="1.5" />
+    <text x="579" y="130" text-anchor="middle" fill="#00ffff" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="18" font-weight="800" letter-spacing="2.4">PRO</text>
+
+    <!-- Visual Morse Pulse Bar for MORSE -->
+    <g transform="translate(46, 184)">
+      <rect x="0" y="0" width="26" height="8" rx="4" fill="#00ff66" filter="url(#neon-tight)" />
+      <rect x="33" y="0" width="26" height="8" rx="4" fill="#00ff66" filter="url(#neon-tight)" />
+      <rect x="76" y="0" width="26" height="8" rx="4" fill="#00ffff" filter="url(#neon-tight)" />
+      <rect x="109" y="0" width="26" height="8" rx="4" fill="#00ffff" filter="url(#neon-tight)" />
+      <rect x="142" y="0" width="26" height="8" rx="4" fill="#00ffff" filter="url(#neon-tight)" />
+      <circle cx="189" cy="4" r="4.2" fill="#00ff66" />
+      <rect x="200" y="0" width="26" height="8" rx="4" fill="#00ff66" />
+      <circle cx="237" cy="4" r="4.2" fill="#00ff66" />
+      <circle cx="261" cy="4" r="4.2" fill="#00ffff" />
+      <circle cx="276" cy="4" r="4.2" fill="#00ffff" />
+      <circle cx="291" cy="4" r="4.2" fill="#00ffff" />
+      <circle cx="315" cy="4" r="4.2" fill="#00ff66" />
+
+      <text x="338" y="8" fill="#66b380" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.4">// MORSE LEARNING LAB &amp; 3D RADIO ARCADE</text>
+    </g>
+
+    <!-- Bilingual Tagline -->
+    <text x="46" y="238" fill="#e6ffef" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" letter-spacing="0.4">像电报员一样敲击，在实战中练成真本事。</text>
+    <text x="46" y="269" fill="#8ad9a7" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="14.5" letter-spacing="0.6">Key like an operator. Sound like a radio. Master Morse through play.</text>
+
+    <!-- Feature Metric Chips (4 cards) -->
+    <g transform="translate(46, 298)" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace">
+      <rect x="0" y="0" width="182" height="54" rx="9" fill="#08150e" stroke="#00ff66" stroke-opacity="0.38" stroke-width="1.2" />
+      <text x="16" y="23" fill="#00ff66" font-size="15" font-weight="800">13 MODULES</text>
+      <text x="16" y="42" fill="#82c99b" font-size="11">Zero to HAM QSO</text>
+
+      <rect x="196" y="0" width="182" height="54" rx="9" fill="#071316" stroke="#00ffff" stroke-opacity="0.38" stroke-width="1.2" />
+      <text x="212" y="23" fill="#00ffff" font-size="15" font-weight="800">6 PLAY MODES</text>
+      <text x="212" y="42" fill="#82c9c9" font-size="11">3D Rhythm &amp; Trench</text>
+
+      <rect x="392" y="0" width="182" height="54" rx="9" fill="#08150e" stroke="#00ff66" stroke-opacity="0.38" stroke-width="1.2" />
+      <text x="408" y="23" fill="#00ff66" font-size="15" font-weight="800">15-ACT STORY</text>
+      <text x="408" y="42" fill="#82c99b" font-size="11">1844–1949 History</text>
+
+      <rect x="588" y="0" width="182" height="54" rx="9" fill="#141106" stroke="#ffcc00" stroke-opacity="0.45" stroke-width="1.2" />
+      <text x="604" y="23" fill="#ffcc00" font-size="15" font-weight="800">5 LEADERBOARDS</text>
+      <text x="604" y="42" fill="#d9c06c" font-size="11">Friend PK + HAM VIP</text>
+    </g>
+  </g>
+
+  <!-- Bottom Signature Strip -->
+  <line x1="36" y1="382" x2="1244" y2="382" stroke="#00ff66" stroke-opacity="0.18" stroke-width="1" />
+  <text x="46" y="407" fill="#66b380" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.2">INSTANT PLAY IN BROWSER  ·  10 RANKS &amp; 21 BADGES  ·  CLOUD SYNC  ·  OFFLINE READY</text>
+  <text x="1234" y="407" text-anchor="end" fill="#c8ffd9" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.4">CREATED BY DAVIDNINE99</text>
+</svg>

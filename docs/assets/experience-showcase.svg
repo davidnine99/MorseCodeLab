@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="MORSE://OPS Pro Experience Overview — Learn, Hear, Play in 3D, and Compete Globally">
+  <defs>
+    <linearGradient id="exp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050907" />
+      <stop offset="100%" stop-color="#070c10" />
+    </linearGradient>
+    <pattern id="exp-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00ff66" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="360" rx="18" fill="url(#exp-bg)" stroke="#00ff66" stroke-opacity="0.32" stroke-width="1.5" />
+  <rect x="1" y="1" width="1278" height="358" rx="17" fill="url(#exp-grid)" />
+
+  <!-- Top Header -->
+  <text x="36" y="42" fill="#00ff66" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="14" font-weight="800" letter-spacing="1.8">THE EXPERIENCE // 一站式摩斯电码沉浸体验</text>
+  <text x="1244" y="42" text-anchor="end" fill="#66b380" font-family="'SF Mono','JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="12" letter-spacing="1">LEARN  ·  LISTEN  ·  PLAY IN 3D  ·  COMPETE</text>
+  <line x1="36" y1="58" x2="1244" y2="58" stroke="#00ff66" stroke-opacity="0.2" stroke-width="1" />
+
+  <!-- 4 Cards -->
+  <!-- Card 1: Learn -->
+  <g transform="translate(36, 80)">
+    <rect x="0" y="0" width="286" height="244" rx="14" fill="#07130c" stroke="#00ff66" stroke-opacity="0.45" stroke-width="1.3" />
+    <rect x="18" y="18" width="94" height="24" rx="5" fill="#00ff66" fill-opacity="0.14" />
+    <text x="65" y="34" text-anchor="middle" fill="#00ff66" font-family="'SF Mono','JetBrains Mono',monospace" font-size="11" font-weight="700" letter-spacing="1">01 // LEARN</text>
+
+    <text x="18" y="76" fill="#ecfff2" font-family="'Inter','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="800">四步系统学习</text>
+    <text x="18" y="99" fill="#82c99b" font-family="'SF Mono','JetBrains Mono',monospace" font-size="12">From First Dit to HAM QSO</text>
+
+    <line x1="18" y1="118" x2="268" y2="118" stroke="#00ff66" stroke-opacity="0.18" stroke-width="1" />
+
+    <g font-family="'Inter','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#c8ffd9">
+      <text x="18" y="146">▸ 13 个免费学习与训练模块</text>
+      <text x="18" y="173">▸ 40 字符标准 Koch 渐进课程</text>
+      <text x="18" y="200">▸ 真实 CQ / RST / QSL 通联</text>
+      <text x="18" y="227">▸ 自由发报示波器与弱项复盘</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Sound -->
+  <g transform="translate(342, 80)">
+    <rect x="0" y="0" width="286" height="244" rx="14" fill="#071316" stroke="#00ffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <rect x="18" y="18" width="96" height="24" rx="5" fill="#00ffff" fill-opacity="0.14" />
+    <text x="66" y="34" text-anchor="middle" fill="#00ffff" font-family="'SF Mono','JetBrains Mono',monospace" font-size="11" font-weight="700" letter-spacing="1">02 // SOUND</text>
+
+    <text x="18" y="76" fill="#e6ffff" font-family="'Inter','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="800">真实短波电台味</text>
+    <text x="18" y="99" fill="#7fd6d6" font-family="'SF Mono','JetBrains Mono',monospace" font-size="12">Authentic Tactile Radio Feel</text>
+
+    <line x1="18" y1="118" x2="268" y2="118" stroke="#00ffff" stroke-opacity="0.18" stroke-width="1" />
+
+    <g font-family="'Inter','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#d4ffff">
+      <text x="18" y="146">▸ 纯净电波 / 战地 / 复古继电器</text>
+      <text x="18" y="173">▸ 可叠加真实短波底噪与干扰</text>
+      <text x="18" y="200">▸ 文本互转与一键音频导出</text>
+      <text x="18" y="227">▸ 桌面机械电键 + 手机双键震动</text>
+    </g>
+  </g>
+
+  <!-- Card 3: 3D Arcade & Story -->
+  <g transform="translate(648, 80)">
+    <rect x="0" y="0" width="286" height="244" rx="14" fill="#140812" stroke="#ff2a85" stroke-opacity="0.5" stroke-width="1.3" />
+    <rect x="18" y="18" width="108" height="24" rx="5" fill="#ff2a85" fill-opacity="0.16" />
+    <text x="72" y="34" text-anchor="middle" fill="#ff66a8" font-family="'SF Mono','JetBrains Mono',monospace" font-size="11" font-weight="700" letter-spacing="1">03 // 3D PLAY</text>
+
+    <text x="18" y="76" fill="#ffe8f3" font-family="'Inter','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="800">3D 街机与历史剧场</text>
+    <text x="18" y="99" fill="#e69cc0" font-family="'SF Mono','JetBrains Mono',monospace" font-size="12">6 High-Adrenaline Modes</text>
+
+    <line x1="18" y1="118" x2="268" y2="118" stroke="#ff2a85" stroke-opacity="0.22" stroke-width="1" />
+
+    <g font-family="'Inter','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#ffd6e8">
+      <text x="18" y="146">▸ 3D 霓虹双轨节奏音游</text>
+      <text x="18" y="173">▸ 3D 前线战壕测向跳频生存</text>
+      <text x="18" y="200">▸ 15 幕 1844–1949 历史电报</text>
+      <text x="18" y="227">▸ 限时冲刺 · 听抄竞技 · 10 关战役</text>
+    </g>
+  </g>
+
+  <!-- Card 4: Compete & Identity -->
+  <g transform="translate(954, 80)">
+    <rect x="0" y="0" width="290" height="244" rx="14" fill="#141106" stroke="#ffcc00" stroke-opacity="0.48" stroke-width="1.3" />
+    <rect x="18" y="18" width="112" height="24" rx="5" fill="#ffcc00" fill-opacity="0.14" />
+    <text x="74" y="34" text-anchor="middle" fill="#ffcc00" font-family="'SF Mono','JetBrains Mono',monospace" font-size="11" font-weight="700" letter-spacing="1">04 // COMPETE</text>
+
+    <text x="18" y="76" fill="#fff8d6" font-family="'Inter','PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="800">荣誉与全球切磋</text>
+    <text x="18" y="99" fill="#d9c06c" font-family="'SF Mono','JetBrains Mono',monospace" font-size="12">Ranks, Callsigns &amp; Global PK</text>
+
+    <line x1="18" y1="118" x2="272" y2="118" stroke="#ffcc00" stroke-opacity="0.2" stroke-width="1" />
+
+    <g font-family="'Inter','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#fff0b8">
+      <text x="18" y="146">▸ 5 大全球排行榜（总榜 / 周榜）</text>
+      <text x="18" y="173">▸ 好友同题 PK 链接与每周主题赛</text>
+      <text x="18" y="200">▸ 10 级军衔 · 21 勋章 · 呼号主页</text>
+      <text x="18" y="227">▸ 持证爱好者可点亮 HAM VIP 盾标</text>
+    </g>
+  </g>
+
+  <!-- Subtle bottom bar -->
+  <text x="640" y="346" text-anchor="middle" fill="#66b380" font-family="'SF Mono','JetBrains Mono',monospace" font-size="11.5" letter-spacing="1">TRY FREE IN BROWSER AT MORSECODE.HELP  ·  SIGN UP FREE FOR FULL SYNC &amp; GLOBAL RANKS</text>
+</svg>
